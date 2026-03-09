@@ -1,0 +1,15 @@
+.env
+etl_pipeline.log
+fastembed
+*__pycache__
+data/chat_history.db
+retriever.log
+*.log
+*.db
+new_env/
+my_env/
+/extra
+*.sqlite3
+*.bin
+Old_code/
+uv.lock

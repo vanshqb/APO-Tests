@@ -1,0 +1,16 @@
+# APO Tests Requirements
+
+# The core orchestration framework that provides LitAgentRunner, APO, and the @agl.rollout decorator
+agentlightning[apo]
+
+# The agent SDK used for creating the sales agent
+openai-agents>=0.10.1
+
+# For structured output schemas
+pydantic>=2.12.5
+
+# For environment variable loading
+python-dotenv>=1.2.1
+
+# Optional but recommended for AsyncOpenAI
+openai>=2.19.0
