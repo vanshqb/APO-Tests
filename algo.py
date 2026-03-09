@@ -5,26 +5,6 @@ Runs the Automatic Prompt Optimization loop sequentially for all agents.
 Uses the InMemoryLightningStore fully in-process to avoid Windows/Gunicorn issues.
 """
 
-import sys
-from unittest.mock import MagicMock
-
-for mod in ['pwd', 'fcntl', 'grp']:
-    sys.modules[mod] = MagicMock()
-
-gunicorn_mock = MagicMock()
-for mod in [
-    'gunicorn',
-    'gunicorn.app',
-    'gunicorn.app.base',
-    'gunicorn.arbiter',
-    'gunicorn.config',
-    'gunicorn.workers',
-    'gunicorn.workers.base',
-    'gunicorn.glogging',
-    'gunicorn.util',
-]:
-    sys.modules[mod] = gunicorn_mock
-
 
 import asyncio
 import json
